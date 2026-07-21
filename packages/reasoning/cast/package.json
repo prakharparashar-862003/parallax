@@ -6,5 +6,8 @@
   "main": "src/index.ts",
   "dependencies": {
     "@parallax/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "@parallax/retrieve": "workspace:*"
   }
 }
