@@ -1,0 +1,215 @@
+{
+  "lockfileVersion": 1,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "parallax",
+      "devDependencies": {
+        "@types/bun": "latest",
+        "typescript": "^5.5.0",
+      },
+    },
+    "apps/api": {
+      "name": "@parallax/api",
+      "version": "1.0.0",
+      "dependencies": {
+        "@parallax/conductor": "workspace:*",
+        "@parallax/shared": "workspace:*",
+      },
+    },
+    "apps/web": {
+      "name": "@parallax/web",
+      "version": "1.0.0",
+      "dependencies": {
+        "@parallax/shared": "workspace:*",
+      },
+    },
+    "packages/input/discover": {
+      "name": "@parallax/discover",
+      "version": "1.0.0",
+      "dependencies": {
+        "@parallax/cache": "workspace:*",
+        "@parallax/shared": "workspace:*",
+      },
+    },
+    "packages/input/orient": {
+      "name": "@parallax/orient",
+      "version": "1.0.0",
+      "dependencies": {
+        "@parallax/shared": "workspace:*",
+      },
+    },
+    "packages/knowledge/cache": {
+      "name": "@parallax/cache",
+      "version": "1.0.0",
+      "dependencies": {
+        "@parallax/shared": "workspace:*",
+      },
+    },
+    "packages/knowledge/retrieve": {
+      "name": "@parallax/retrieve",
+      "version": "1.0.0",
+      "dependencies": {
+        "@parallax/cache": "workspace:*",
+        "@parallax/shared": "workspace:*",
+        "@parallax/source-registry": "workspace:*",
+      },
+    },
+    "packages/knowledge/source-registry": {
+      "name": "@parallax/source-registry",
+      "version": "1.0.0",
+      "dependencies": {
+        "@parallax/shared": "workspace:*",
+      },
+    },
+    "packages/orchestration/conductor": {
+      "name": "@parallax/conductor",
+      "version": "1.0.0",
+      "dependencies": {
+        "@parallax/shared": "workspace:*",
+        "@parallax/state-store": "workspace:*",
+      },
+    },
+    "packages/orchestration/state-store": {
+      "name": "@parallax/state-store",
+      "version": "1.0.0",
+      "dependencies": {
+        "@parallax/shared": "workspace:*",
+      },
+    },
+    "packages/presentation/compose": {
+      "name": "@parallax/compose",
+      "version": "1.0.0",
+      "dependencies": {
+        "@parallax/shared": "workspace:*",
+      },
+    },
+    "packages/quality/verify": {
+      "name": "@parallax/verify",
+      "version": "1.0.0",
+      "dependencies": {
+        "@parallax/shared": "workspace:*",
+      },
+    },
+    "packages/reasoning/cast": {
+      "name": "@parallax/cast",
+      "version": "1.0.0",
+      "dependencies": {
+        "@parallax/shared": "workspace:*",
+      },
+    },
+    "packages/reasoning/drift": {
+      "name": "@parallax/drift",
+      "version": "1.0.0",
+      "dependencies": {
+        "@parallax/shared": "workspace:*",
+      },
+    },
+    "packages/reasoning/exposure": {
+      "name": "@parallax/exposure",
+      "version": "1.0.0",
+      "dependencies": {
+        "@parallax/shared": "workspace:*",
+      },
+    },
+    "packages/reasoning/flow": {
+      "name": "@parallax/flow",
+      "version": "1.0.0",
+      "dependencies": {
+        "@parallax/shared": "workspace:*",
+      },
+    },
+    "packages/reasoning/friction": {
+      "name": "@parallax/friction",
+      "version": "1.0.0",
+      "dependencies": {
+        "@parallax/shared": "workspace:*",
+      },
+    },
+    "packages/reasoning/landscape": {
+      "name": "@parallax/landscape",
+      "version": "1.0.0",
+      "dependencies": {
+        "@parallax/shared": "workspace:*",
+      },
+    },
+    "packages/reasoning/prospect": {
+      "name": "@parallax/prospect",
+      "version": "1.0.0",
+      "dependencies": {
+        "@parallax/shared": "workspace:*",
+      },
+    },
+    "packages/reasoning/remedy": {
+      "name": "@parallax/remedy",
+      "version": "1.0.0",
+      "dependencies": {
+        "@parallax/shared": "workspace:*",
+      },
+    },
+    "packages/reasoning/scale": {
+      "name": "@parallax/scale",
+      "version": "1.0.0",
+      "dependencies": {
+        "@parallax/shared": "workspace:*",
+      },
+    },
+    "packages/shared": {
+      "name": "@parallax/shared",
+      "version": "1.0.0",
+    },
+  },
+  "packages": {
+    "@parallax/api": ["@parallax/api@workspace:apps/api"],
+
+    "@parallax/cache": ["@parallax/cache@workspace:packages/knowledge/cache"],
+
+    "@parallax/cast": ["@parallax/cast@workspace:packages/reasoning/cast"],
+
+    "@parallax/compose": ["@parallax/compose@workspace:packages/presentation/compose"],
+
+    "@parallax/conductor": ["@parallax/conductor@workspace:packages/orchestration/conductor"],
+
+    "@parallax/discover": ["@parallax/discover@workspace:packages/input/discover"],
+
+    "@parallax/drift": ["@parallax/drift@workspace:packages/reasoning/drift"],
+
+    "@parallax/exposure": ["@parallax/exposure@workspace:packages/reasoning/exposure"],
+
+    "@parallax/flow": ["@parallax/flow@workspace:packages/reasoning/flow"],
+
+    "@parallax/friction": ["@parallax/friction@workspace:packages/reasoning/friction"],
+
+    "@parallax/landscape": ["@parallax/landscape@workspace:packages/reasoning/landscape"],
+
+    "@parallax/orient": ["@parallax/orient@workspace:packages/input/orient"],
+
+    "@parallax/prospect": ["@parallax/prospect@workspace:packages/reasoning/prospect"],
+
+    "@parallax/remedy": ["@parallax/remedy@workspace:packages/reasoning/remedy"],
+
+    "@parallax/retrieve": ["@parallax/retrieve@workspace:packages/knowledge/retrieve"],
+
+    "@parallax/scale": ["@parallax/scale@workspace:packages/reasoning/scale"],
+
+    "@parallax/shared": ["@parallax/shared@workspace:packages/shared"],
+
+    "@parallax/source-registry": ["@parallax/source-registry@workspace:packages/knowledge/source-registry"],
+
+    "@parallax/state-store": ["@parallax/state-store@workspace:packages/orchestration/state-store"],
+
+    "@parallax/verify": ["@parallax/verify@workspace:packages/quality/verify"],
+
+    "@parallax/web": ["@parallax/web@workspace:apps/web"],
+
+    "@types/bun": ["@types/bun@1.3.14", "", { "dependencies": { "bun-types": "1.3.14" } }, "sha512-h1hFqFVcvAvD9j9K7ZW7vd82aSA+rTdznZa+5bwvCwqSB1jmmfLcbIWhOLx1/+boy/xmjgCs/OMUL8hRJSmnPw=="],
+
+    "@types/node": ["@types/node@26.1.1", "", { "dependencies": { "undici-types": "~8.3.0" } }, "sha512-nxAkRSVkN1Y0JC1W8ky/fTfkGsMmcrRsbx+3XoZE+rMOX71kLYTV7fLXpqud1GpbpP5TuffXFqfX7fH2GgZREw=="],
+
+    "bun-types": ["bun-types@1.3.14", "", { "dependencies": { "@types/node": "*" } }, "sha512-4N0ig0fEomHt5R0KCFWjovxow98rIoRwKolrYdCcknNwMekCXRnWEUvgu5soYV8QXtVsrUD8B95MBOZGPvr6KQ=="],
+
+    "typescript": ["typescript@5.9.3", "", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, "sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw=="],
+
+    "undici-types": ["undici-types@8.3.0", "", {}, "sha512-j375ScV60dom+YkPFIfTLcOiPxkN/buHz5GobjLhixFuANaNs3C9l4GmrWqejgXWJ7BbJcFYpTEUkS1Ge8bpZQ=="],
+  }
+}

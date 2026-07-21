@@ -1,0 +1,7 @@
+[install]
+# Use workspace protocol for internal packages
+save-workspace-protocol = true
+
+[install.scopes]
+# Ensure workspace packages are preferred
+"@parallax/*" = { workspace = true }

@@ -1,0 +1,39 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ESNext"],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "baseUrl": ".",
+    "paths": {
+      "@parallax/shared": ["packages/shared/src"],
+      "@parallax/orient": ["packages/input/orient/src"],
+      "@parallax/discover": ["packages/input/discover/src"],
+      "@parallax/retrieve": ["packages/knowledge/retrieve/src"],
+      "@parallax/source-registry": ["packages/knowledge/source-registry/src"],
+      "@parallax/cache": ["packages/knowledge/cache/src"],
+      "@parallax/landscape": ["packages/reasoning/landscape/src"],
+      "@parallax/cast": ["packages/reasoning/cast/src"],
+      "@parallax/flow": ["packages/reasoning/flow/src"],
+      "@parallax/friction": ["packages/reasoning/friction/src"],
+      "@parallax/remedy": ["packages/reasoning/remedy/src"],
+      "@parallax/drift": ["packages/reasoning/drift/src"],
+      "@parallax/exposure": ["packages/reasoning/exposure/src"],
+      "@parallax/scale": ["packages/reasoning/scale/src"],
+      "@parallax/prospect": ["packages/reasoning/prospect/src"],
+      "@parallax/verify": ["packages/quality/verify/src"],
+      "@parallax/compose": ["packages/presentation/compose/src"],
+      "@parallax/conductor": ["packages/orchestration/conductor/src"],
+      "@parallax/state-store": ["packages/orchestration/state-store/src"]
+    }
+  },
+  "exclude": ["**/dist", "node_modules"]
+}

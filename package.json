@@ -1,0 +1,24 @@
+{
+  "name": "parallax",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/shared",
+    "packages/input/*",
+    "packages/knowledge/*",
+    "packages/reasoning/*",
+    "packages/quality/*",
+    "packages/presentation/*",
+    "packages/orchestration/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "bun run --filter '*' build"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.5.0"
+  }
+}
