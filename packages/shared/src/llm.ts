@@ -746,6 +746,571 @@ function mockFlowClimateTech(): string {
   });
 }
 
+// ── Friction mock responses
+
+function mockFrictionRestaurantSaaS(): string {
+  return JSON.stringify({
+    problems: [
+      {
+        id: "high-turnover",
+        description:
+          "Restaurant industry employee turnover averages 73% annually, the highest of any sector. Constant hiring, onboarding, and retraining drains management time and erodes service consistency. This is the single most cited operational pain point across restaurant operators.",
+        who_feels_it: [
+          "Restaurant operators (independent and chain)",
+          "General managers",
+          "Shift supervisors",
+        ],
+        severity: "critical",
+        frequency: "constant",
+        root_causes: [
+          "Low average wages ($15.87/hr vs. $29.96/hr private sector average)",
+          "Limited career advancement paths in hourly roles",
+          "High-stress, physically demanding work environment",
+          "Irregular scheduling making work-life balance difficult",
+        ],
+        accepted_as_normal: true,
+      },
+      {
+        id: "thin-margins",
+        description:
+          "Restaurants operate on razor-thin margins: 3-6% for full-service and 6-9% for quick-service. A single cost increase in food, labor, or rent can wipe out profitability. Operators have almost no buffer against external shocks.",
+        who_feels_it: [
+          "Restaurant owners and operators",
+          "Independent restaurant entrepreneurs",
+          "Franchisees",
+        ],
+        severity: "critical",
+        frequency: "constant",
+        root_causes: [
+          "Food costs represent 28-35% of revenue and are volatile",
+          "Labor costs at 25-35% of revenue with upward wage pressure",
+          "Occupancy costs at 5-10% of revenue in prime locations",
+          "Limited pricing power — diners are price-sensitive",
+        ],
+        accepted_as_normal: true,
+      },
+      {
+        id: "delivery-commissions",
+        description:
+          "Third-party delivery platforms (DoorDash, Uber Eats, Grubhub) charge commission fees of 15-30% per order, often exceeding the restaurant's own margin on the order. Restaurants feel trapped — they need delivery volume to compete but lose money on every third-party order.",
+        who_feels_it: [
+          "Restaurant operators",
+          "Independent restaurants (most affected)",
+          "Quick-service and fast-casual concepts",
+        ],
+        severity: "critical",
+        frequency: "constant",
+        root_causes: [
+          "Aggregator duopoly/oligopoly with high bargaining power",
+          "Restaurants lack the marketing reach to drive direct ordering",
+          "Customer habit formed around aggregator apps",
+          "Aggregators control the customer relationship and data",
+        ],
+        accepted_as_normal: false,
+      },
+      {
+        id: "fragmented-tech",
+        description:
+          "Restaurant operators juggle 5-10 disconnected software systems: POS, online ordering, reservations, inventory, labor scheduling, accounting, loyalty, and delivery management. These systems rarely talk to each other, creating data silos, duplicate data entry, and reconciliation headaches.",
+        who_feels_it: [
+          "Restaurant operators",
+          "General managers",
+          "Multi-location operators",
+          "Franchise owners",
+        ],
+        severity: "pain",
+        frequency: "constant",
+        root_causes: [
+          "Vendor lock-in — POS systems are hard to replace",
+          "Lack of industry-standard APIs between vertical tools",
+          "Acquisition-driven consolidation creating frankenstein platforms",
+          "Each department (operations, marketing, finance) buys own tools",
+        ],
+        accepted_as_normal: true,
+      },
+      {
+        id: "labor-shortage",
+        description:
+          "Persistent labor shortages across both front-of-house and back-of-house roles. Restaurants compete with gig economy platforms, retail, and warehousing for the same worker pool. Many operators report running at 70-80% of desired staffing levels.",
+        who_feels_it: [
+          "Restaurant operators",
+          "Kitchen managers",
+          "Franchise owners",
+        ],
+        severity: "pain",
+        frequency: "regular",
+        root_causes: [
+          "Competition from gig economy (DoorDash, Instacart) for flexible workers",
+          "Post-pandemic workforce reduction — 1M+ restaurant workers left the industry permanently",
+          "Immigration policy constraints affecting kitchen staff pipeline",
+          "Wage pressure from big-box retailers and Amazon warehouses",
+        ],
+        accepted_as_normal: false,
+      },
+      {
+        id: "food-waste",
+        description:
+          "Restaurants lose an estimated $162 billion globally to food waste annually, with 40% occurring at the preparation stage due to poor inventory management and forecasting. Reducing waste by 2% can increase net margins by 15-20%, yet most operators lack the tools.",
+        who_feels_it: [
+          "Restaurant operators",
+          "Kitchen managers",
+          "Sustainability-conscious chains",
+        ],
+        severity: "pain",
+        frequency: "constant",
+        root_causes: [
+          "Manual inventory tracking with poor accuracy",
+          "Inability to forecast demand accurately (weather, events, seasonality)",
+          "Over-preparation to avoid running out of menu items",
+          "Lack of real-time waste tracking and analytics",
+        ],
+        accepted_as_normal: true,
+      },
+      {
+        id: "pci-compliance",
+        description:
+          "PCI DSS 4.0 compliance (effective 2025) requires significant POS system upgrades for payment security. Many smaller restaurants are running outdated systems that won't meet the new standard, risking fines and losing the ability to process card payments.",
+        who_feels_it: [
+          "Independent restaurant operators",
+          "Small chain operators",
+          "IT managers at enterprise chains",
+        ],
+        severity: "pain",
+        frequency: "regular",
+        root_causes: [
+          "PCI DSS 4.0 introduces new requirements for payment security",
+          "Legacy on-premise POS systems cannot be patched to comply",
+          "Independent operators lack IT expertise to navigate compliance",
+          "Cost of hardware refresh is significant for thin-margin businesses",
+        ],
+        accepted_as_normal: false,
+      },
+    ],
+    most_cited: [
+      "high-turnover",
+      "thin-margins",
+      "delivery-commissions",
+      "labor-shortage",
+      "fragmented-tech",
+      "food-waste",
+      "pci-compliance",
+    ],
+  });
+}
+
+function mockFrictionClimateTech(): string {
+  return JSON.stringify({
+    problems: [
+      {
+        id: "regulatory-uncertainty",
+        description:
+          "Climate tech companies face significant regulatory uncertainty across jurisdictions. The SEC climate disclosure rule, EU CSRD, and potential political shifts create an unstable compliance landscape. Companies must build for regulations that may change with each election cycle — a risk cited by 47% of climate tech founders.",
+        who_feels_it: [
+          "Climate tech startups and scale-ups",
+          "Carbon accounting platform companies",
+          "Project developers relying on tax credits",
+          "Enterprise sustainability teams",
+        ],
+        severity: "critical",
+        frequency: "constant",
+        root_causes: [
+          "Political polarization around climate policy",
+          "Jurisdictional fragmentation (US SEC vs. EU CSRD vs. state-level rules)",
+          "IRA provisions at risk from administration changes",
+          "Carbon pricing absence in the US creates policy vacuum",
+        ],
+        accepted_as_normal: false,
+      },
+      {
+        id: "high-capex",
+        description:
+          "Hardware climate tech (battery manufacturing, direct air capture, green hydrogen, fusion) requires enormous upfront capital. A single battery gigafactory costs $2-5 billion and takes 3-5 years to reach production. This capital intensity limits the number of players and makes scaling dependent on policy support and patient capital.",
+        who_feels_it: [
+          "Hardware climate tech startups",
+          "Project developers and infrastructure funds",
+          "Investors in climate hardware",
+        ],
+        severity: "critical",
+        frequency: "constant",
+        root_causes: [
+          "Physical infrastructure requires massive upfront investment",
+          "Venture capital timelines (10-year funds) mismatch infrastructure timelines (20+ years)",
+          "Limited pool of infrastructure investors willing to take technology risk",
+          "Manufacturing scale-up is inherently slow and capital-intensive",
+        ],
+        accepted_as_normal: true,
+      },
+      {
+        id: "long-sales-cycles",
+        description:
+          "Enterprise sales cycles in climate tech average 12-18 months due to the complexity of sustainability procurement, involvement of multiple stakeholders (sustainability, procurement, finance, legal), and the fact that carbon accounting/SaaS is a new budget category without established procurement processes. 54% of founders cite this as a primary scaling barrier.",
+        who_feels_it: [
+          "Climate SaaS startups",
+          "Carbon accounting platform companies",
+          "Climate fintech companies",
+        ],
+        severity: "pain",
+        frequency: "constant",
+        root_causes: [
+          "Carbon accounting is a new budget category — no established procurement playbook",
+          "Multiple stakeholder involvement (sustainability, finance, legal, IT, procurement)",
+          "Enterprise compliance timelines are inherently slow",
+          "Buyers need to build internal consensus on methodology before selecting tools",
+        ],
+        accepted_as_normal: true,
+      },
+      {
+        id: "greenwashing",
+        description:
+          "The credibility crisis in voluntary carbon markets — 90%+ of rainforest offset credits from Verra were found to be 'phantom credits' — has eroded trust across the entire climate tech ecosystem. Companies making genuine climate claims are guilty until proven innocent. This damages demand for carbon removal and offsets.",
+        who_feels_it: [
+          "Carbon removal and offset companies",
+          "Corporate sustainability buyers",
+          "MRV (monitoring, reporting, verification) companies",
+          "Climate tech investors",
+        ],
+        severity: "critical",
+        frequency: "regular",
+        root_causes: [
+          "Verra phantom credit scandal exposed systemic quality failures",
+          "Lack of standardized MRV methodologies across carbon project types",
+          "Low-quality offset projects flooding the market at unsustainably low prices",
+          "Media and activist scrutiny creates reputational risk for corporate buyers",
+        ],
+        accepted_as_normal: false,
+      },
+      {
+        id: "talent-gap",
+        description:
+          "Climate tech competes with big tech (Google, Meta, OpenAI, etc.) for AI/ML engineers, data scientists, and software talent. Climate companies typically offer lower compensation and are perceived as riskier career bets. The talent gap is most acute in software roles where climate domain knowledge is also needed.",
+        who_feels_it: [
+          "Climate tech startups (especially software)",
+          "Carbon accounting platform companies",
+          "Climate analytics companies",
+        ],
+        severity: "pain",
+        frequency: "regular",
+        root_causes: [
+          "Compensation disparity with big tech and AI companies",
+          "Perceived career risk — climate tech startups seen as less stable",
+          "Niche skill requirement — need both domain expertise and technical skills",
+          "Limited pipeline from university programs that combine climate + CS",
+        ],
+        accepted_as_normal: false,
+      },
+      {
+        id: "mrv-challenges",
+        description:
+          "Measurement, Reporting, and Verification (MRV) remains the Achilles' heel of climate tech. Without credible, standardized MRV, carbon credits, corporate net-zero claims, and climate investments are built on sand. Current MRV approaches are expensive, slow, inconsistent across methodologies, and difficult to automate.",
+        who_feels_it: [
+          "Carbon credit registries and certifiers",
+          "Corporate sustainability teams",
+          "Climate tech investors and due diligence teams",
+          "Regulators (SEC, EU)",
+        ],
+        severity: "critical",
+        frequency: "constant",
+        root_causes: [
+          "No universal MRV standard — methodologies vary by project type and certifier",
+          "Manual verification processes are expensive and slow (auditor site visits)",
+          "Satellite and sensor-based MRV is promising but not yet widely accepted",
+          "Auditor capacity constraints — limited number of qualified verifiers",
+        ],
+        accepted_as_normal: false,
+      },
+      {
+        id: "grid-interconnection",
+        description:
+          "Renewable energy and storage projects face 3-5+ year grid interconnection queues in most US regions. The transmission infrastructure needed to connect new clean generation to demand centers is severely constrained and slow to permit and build. This bottleneck delays project timelines and increases costs.",
+        who_feels_it: [
+          "Renewable energy developers",
+          "Energy storage project developers",
+          "EV charging network operators",
+          "Utilities",
+        ],
+        severity: "critical",
+        frequency: "constant",
+        root_causes: [
+          "Transmission infrastructure buildout takes 7-15 years from planning to operation",
+          "Interconnection queue backlogs at regional transmission operators",
+          "Siting and permitting challenges for new transmission lines",
+          "Misaligned incentives — incumbent generators benefit from transmission scarcity",
+        ],
+        accepted_as_normal: true,
+      },
+    ],
+    most_cited: [
+      "regulatory-uncertainty",
+      "high-capex",
+      "mrv-challenges",
+      "greenwashing",
+      "long-sales-cycles",
+      "grid-interconnection",
+      "talent-gap",
+    ],
+  });
+}
+
+// ── Remedy mock responses
+
+function mockRemedyRestaurantSaaS(): string {
+  return JSON.stringify({
+    solutions: [
+      {
+        id: "toast-pos",
+        description:
+          "Toast provides an integrated cloud POS and restaurant management platform covering payment processing, online ordering, kitchen display, inventory, labor scheduling, and CRM. Serves 100K+ locations with $3.9B annualized payment volume. The dominant mid-market and upmarket platform.",
+        provider: "Toast Inc.",
+        provider_type: "startup",
+        maturity: "established",
+        addressed_problem_description:
+          "Fragmented restaurant technology — consolidates POS, payments, online ordering, and operations into one platform. Addresses PCI compliance with cloud-native security. Provides data layer across previously siloed systems.",
+        gaps: [
+          "Not affordable for many independent restaurants (starting ~$69/month/terminal plus hardware)",
+          "Primarily US-focused; limited international coverage",
+          "Inventory management module considered weaker than best-of-breed alternatives",
+          "Lock-in: switching from Toast is operationally disruptive and expensive",
+        ],
+        switching_cost: "high",
+      },
+      {
+        id: "square-restaurants",
+        description:
+          "Square for Restaurants offers a simpler, more affordable POS solution integrated with Square's payment processing and broader ecosystem (Square Online, Square Loyalty, Square Payroll). Strong in SMB, counter-service, and quick-service segments.",
+        provider: "Square (Block Inc.)",
+        provider_type: "enterprise",
+        maturity: "established",
+        addressed_problem_description:
+          "Low-cost, easy-to-deploy POS for smaller operators. Reduces technology fragmentation with Square ecosystem integrations. Addresses PCI compliance through integrated payments.",
+        gaps: [
+          "Feature depth insufficient for complex full-service and enterprise restaurants",
+          "Limited advanced inventory management",
+          "Weaker in fine dining and high-touch service models",
+        ],
+        switching_cost: "medium",
+      },
+      {
+        id: "marginedge-inventory",
+        description:
+          "MarginEdge provides restaurant-specific invoice processing and inventory management. Automates invoice data entry via OCR, tracks food costs in real-time, and integrates with major POS systems. $45M Series C, focused on the inventory niche.",
+        provider: "MarginEdge",
+        provider_type: "startup",
+        maturity: "growing",
+        addressed_problem_description:
+          "Food waste and poor inventory visibility — automates what is traditionally a manual, error-prone process. Reduces food costs by 2-5% through real-time cost tracking and waste identification.",
+        gaps: [
+          "Does not solve POS or payment processing — must integrate with existing POS",
+          "Focused on inventory only; does not address labor scheduling or CRM",
+          "Primarily US market; international expansion limited",
+        ],
+        switching_cost: "medium",
+      },
+      {
+        id: "7shifts-scheduling",
+        description:
+          "7shifts is a specialized restaurant labor scheduling and team management platform. Handles shift scheduling, time-off requests, labor compliance, tip pooling, and team communication. Integrates with most major POS systems.",
+        provider: "7shifts",
+        provider_type: "startup",
+        maturity: "growing",
+        addressed_problem_description:
+          "Labor scheduling inefficiency and high turnover — reduces manager time spent on scheduling by 80% and improves employee retention through better schedule predictability and communication.",
+        gaps: [
+          "Does not address root causes of turnover (wages, career paths, working conditions)",
+          "Limited to scheduling and team management — no payroll processing",
+          "Dependent on POS integration for sales-based labor forecasting",
+        ],
+        switching_cost: "low",
+      },
+      {
+        id: "direct-ordering",
+        description:
+          "Direct online ordering platforms (Olo, Lunchbox, Popmenu, Toast Online Ordering) enable restaurants to accept orders through their own website and app, bypassing third-party aggregator commissions. Growing at 20%+ annually as restaurants seek to reclaim margins and customer relationships.",
+        provider: "Olo, Lunchbox, Toast, and others",
+        provider_type: "startup",
+        maturity: "growing",
+        addressed_problem_description:
+          "Third-party delivery commissions (15-30%) — direct ordering reduces commission costs to 0-5% (payment processing only). Restaurants retain customer data and relationship.",
+        gaps: [
+          "Restaurants must drive their own traffic — no built-in customer acquisition like DoorDash/Uber Eats",
+          "Requires marketing investment to shift customer behavior away from aggregator apps",
+          "Does not solve delivery logistics — restaurants need their own drivers or a delivery-as-a-service partner",
+          "Fragmented market with many providers; no clear single leader",
+        ],
+        switching_cost: "medium",
+      },
+      {
+        id: "ai-forecasting",
+        description:
+          "AI-powered demand forecasting and inventory optimization platforms (e.g., PreciTaste, ClearCOGS, 5-Out) use machine learning on historical sales, weather, events, and foot traffic data to predict demand and automate ordering. Emerging category with strong ROI data.",
+        provider: "PreciTaste, ClearCOGS, 5-Out, and others",
+        provider_type: "startup",
+        maturity: "emerging",
+        addressed_problem_description:
+          "Food waste from poor forecasting — AI reduces over-preparation and stockouts. Early adopters report 2-5% reduction in food costs. Also addresses labor allocation by predicting peak demand periods.",
+        gaps: [
+          "Requires clean historical data that many independent restaurants lack",
+          "High upfront cost and integration complexity for small operators",
+          "Accuracy depends on data quality — garbage in, garbage out",
+          "Limited adoption; most restaurants still use manual methods or simple rules",
+        ],
+        switching_cost: "low",
+      },
+      {
+        id: "manual-processes",
+        description:
+          "Many independent restaurants still rely on spreadsheets, paper tickets, whiteboards, and phone calls for inventory, scheduling, ordering, and customer management. This is the default 'solution' for operators who can't afford or don't trust technology platforms.",
+        provider: "Manual processes (spreadsheets, paper, phone)",
+        provider_type: "manual",
+        maturity: "established",
+        addressed_problem_description:
+          "Lowest upfront cost approach. No vendor lock-in. Familiar to operators who have always worked this way. Addresses the 'I can't afford software' concern, though at enormous hidden cost in efficiency and margin.",
+        gaps: [
+          "Zero automation — all data entry and analysis is manual and error-prone",
+          "No real-time visibility into costs, sales, or waste",
+          "Does not address PCI compliance, delivery integration, or customer data collection",
+          "The hidden cost in manager hours and margin loss often exceeds software subscription costs",
+        ],
+        switching_cost: "low",
+      },
+    ],
+    uncovered_problems: [
+      "High employee turnover (73%) — no software solution fundamentally addresses the root causes of restaurant turnover (low wages, limited career paths, irregular schedules). Scheduling tools help at the margin but can't fix structural wage and career issues.",
+      "Razor-thin 3-6% margins — technology can reduce costs at the margin but the fundamental economics of the restaurant business (labor-intensive, perishable inventory, fixed occupancy costs) mean margins are structurally low and no SaaS solution changes that equation.",
+    ],
+  });
+}
+
+function mockRemedyClimateTech(): string {
+  return JSON.stringify({
+    solutions: [
+      {
+        id: "watershed-carbon-accounting",
+        description:
+          "Watershed provides enterprise carbon accounting software that automates GHG emissions measurement across Scope 1, 2, and 3. Integrates with ERP, travel, cloud, and supply chain data sources. Serves major enterprises including Shopify, Stripe, and Walmart. $1.8B valuation.",
+        provider: "Watershed",
+        provider_type: "startup",
+        maturity: "established",
+        addressed_problem_description:
+          "Carbon accounting complexity and regulatory compliance burden (SEC, CSRD) — automates data collection and reporting that would otherwise require large sustainability teams and manual spreadsheet work. Addresses greenwashing concerns through auditable emissions data.",
+        gaps: [
+          "Primarily serves large enterprises; mid-market companies underserved",
+          "Scope 3 (supply chain) measurement remains partially estimated due to supplier data gaps",
+          "Does not provide carbon removal or offset procurement — measurement only",
+          "High price point ($50K-$500K+/year) limits addressable market",
+        ],
+        switching_cost: "high",
+      },
+      {
+        id: "climeworks-dac",
+        description:
+          "Climeworks operates direct air capture (DAC) facilities that remove CO2 directly from the atmosphere and store it permanently underground. Sells carbon removal credits to corporates (Microsoft, Stripe, Shopify) at $600-1000/ton. $1.6B valuation.",
+        provider: "Climeworks",
+        provider_type: "startup",
+        maturity: "growing",
+        addressed_problem_description:
+          "Need for permanent, verifiable carbon removal (vs. avoidance offsets) — DAC provides high-integrity carbon removal with clear MRV. Addresses greenwashing concerns by offering credits that represent real, measurable, permanent removal.",
+        gaps: [
+          "Extremely expensive ($600-1000/ton vs. $5-15/ton for low-quality offsets)",
+          "Current capacity is tiny (<10,000 tons/year vs. billions needed)",
+          "Energy-intensive process — must be powered by renewables to be net-negative",
+          "Scaling to meaningful capacity requires massive capital investment and decades",
+        ],
+        switching_cost: "low",
+      },
+      {
+        id: "sylvera-mrv",
+        description:
+          "Sylvera provides independent carbon credit ratings and quality assessments. Uses satellite imagery, machine learning, and on-the-ground data to evaluate whether carbon projects deliver real emissions reductions. Addresses the credibility crisis in carbon markets.",
+        provider: "Sylvera",
+        provider_type: "startup",
+        maturity: "growing",
+        addressed_problem_description:
+          "MRV credibility crisis and greenwashing — provides independent, technology-enabled quality assessment that carbon credit buyers can trust. Replaces reliance on self-reported project data and infrequent auditor visits.",
+        gaps: [
+          "Ratings cover only a subset of carbon project types (forestry, some tech)",
+          "Buyer adoption of ratings as procurement criterion is still growing",
+          "Does not replace the need for registry-level reform (Verra, Gold Standard)",
+          "Commercial model depends on carbon market growth which is uncertain",
+        ],
+        switching_cost: "low",
+      },
+      {
+        id: "northvolt-batteries",
+        description:
+          "Northvolt manufactures sustainable lithium-ion batteries for EVs and grid storage in Europe. Uses hydroelectric power and recycled materials to produce batteries with 80% lower carbon footprint than Asian alternatives. $12B valuation.",
+        provider: "Northvolt",
+        provider_type: "startup",
+        maturity: "growing",
+        addressed_problem_description:
+          "High-CAPEX battery manufacturing and supply chain dependency on Asia — provides regional, low-carbon battery supply for European automakers and grid storage. Addresses the mineral supply chain bottleneck through recycling integration.",
+        gaps: [
+          "Massive capital requirements limit number of players who can compete",
+          "Still dependent on lithium, cobalt, nickel supply chains (partially addressed through recycling)",
+          "Production capacity insufficient relative to projected EV demand",
+          "Geographic concentration in Europe — does not serve North American or Asian markets directly",
+        ],
+        switching_cost: "high",
+      },
+      {
+        id: "persefoni-enterprise",
+        description:
+          "Persefoni provides climate management and accounting platform with particular strength in financial services. Helps banks, insurers, and asset managers measure financed emissions (Scope 3 Category 15) and comply with climate disclosure regulations.",
+        provider: "Persefoni",
+        provider_type: "startup",
+        maturity: "growing",
+        addressed_problem_description:
+          "Financial sector carbon accounting complexity — addresses the unique challenge of measuring portfolio-level emissions for banks and asset managers. Supports regulatory compliance (SEC, EU SFDR, TCFD).",
+        gaps: [
+          "Focused on financial services vertical; less suitable for other industries",
+          "Financed emissions methodologies are still evolving — results carry uncertainty",
+          "Competition from generalist platforms (Watershed, Salesforce Net Zero Cloud) expanding into finance",
+        ],
+        switching_cost: "medium",
+      },
+      {
+        id: "patch-marketplace",
+        description:
+          "Patch provides a carbon credit marketplace API that enables any platform to embed carbon removal purchases. Developer-first approach — companies like EQT, Bain, and Apollo use Patch to offer carbon removal to their customers and portfolio companies.",
+        provider: "Patch",
+        provider_type: "startup",
+        maturity: "emerging",
+        addressed_problem_description:
+          "Fragmented carbon credit purchasing — simplifies procurement by aggregating carbon removal suppliers behind a single API. Reduces the complexity of evaluating and purchasing from multiple carbon removal providers.",
+        gaps: [
+          "Quality depends on the underlying projects in the marketplace",
+          "API model requires developer integration — not turnkey for non-technical buyers",
+          "Relatively small carbon removal supply limits transaction volume",
+          "Does not address the fundamental supply shortage of high-quality carbon removal",
+        ],
+        switching_cost: "low",
+      },
+      {
+        id: "in-house-sustainability",
+        description:
+          "Many enterprises build in-house sustainability teams that manage carbon accounting, reporting, and offset procurement using spreadsheets, consultants, and manual data collection. This is the default approach for companies not yet ready to invest in specialized climate software.",
+        provider: "In-house teams + spreadsheets + consultants",
+        provider_type: "manual",
+        maturity: "established",
+        addressed_problem_description:
+          "Full control over data and methodology. Avoids vendor lock-in. Can be customized to the company's specific needs. The approach that companies use before reaching the scale where dedicated software ROI is clear.",
+        gaps: [
+          "Extremely labor-intensive — sustainability teams spend 60-80% of time on data collection and cleaning vs. strategy",
+          "Prone to errors and inconsistencies — manual spreadsheet processes don't scale",
+          "Cannot keep up with evolving regulatory requirements (SEC, CSRD updates)",
+          "Audit trail is weak — difficult to defend emissions claims to regulators or stakeholders",
+          "Does not enable real-time decision-making or scenario analysis",
+        ],
+        switching_cost: "low",
+      },
+    ],
+    uncovered_problems: [
+      "Grid interconnection backlog (3-5+ year queues) — no software solution can solve the physical and regulatory constraints of transmission infrastructure buildout. This is a policy and investment problem, not a technology gap.",
+      "Talent gap relative to big tech — compensation disparity between climate tech and AI/big tech companies cannot be solved by any product. Requires structural changes in how climate companies are funded and how talent is compensated (e.g., equity structures, mission alignment incentives).",
+      "Political/regulatory reversal risk — the possibility that the IRA or key climate policies could be rolled back after elections is a systemic risk that no company or product can eliminate. Companies can only build in flexibility and geographic diversification.",
+    ],
+  });
+}
+
 // ── Main LLM Interface ──────────────────────────────────────────
 
 /**
@@ -808,6 +1373,16 @@ function getMockResponse(
     if (isCT) return mockFlowClimateTech();
   }
 
+  if (component === "friction") {
+    if (isRSSaaS) return mockFrictionRestaurantSaaS();
+    if (isCT) return mockFrictionClimateTech();
+  }
+
+  if (component === "remedy") {
+    if (isRSSaaS) return mockRemedyRestaurantSaaS();
+    if (isCT) return mockRemedyClimateTech();
+  }
+
   // Fallback: return a minimal valid structure based on component
   return getFallbackMock(component, industry);
 }
@@ -818,6 +1393,15 @@ function getMockResponse(
  */
 function inferComponent(systemPrompt: string): string {
   const lower = systemPrompt.toLowerCase();
+  // Check explicit component names first (most specific)
+  if (lower.includes("you are friction")) return "friction";
+  if (lower.includes("you are remedy")) return "remedy";
+  if (lower.includes("you are landscape")) return "landscape";
+  if (lower.includes("you are cast")) return "cast";
+  if (lower.includes("you are flow")) return "flow";
+  // Fallback: keyword-based detection
+  if (lower.includes("problem") || lower.includes("pain point")) return "friction";
+  if (lower.includes("solution")) return "remedy";
   if (lower.includes("landscape") || lower.includes("industry overview") || lower.includes("industry primer")) return "landscape";
   if (lower.includes("cast") || lower.includes("participant") || lower.includes("porters")) return "cast";
   if (lower.includes("flow") || lower.includes("value chain") || lower.includes("porter")) return "flow";
@@ -857,6 +1441,18 @@ function getFallbackMock(component: string, industry: string): string {
       value_concentration: "Information not available.",
       key_dependencies: [],
       revenue_flows: "Information not available.",
+    });
+  }
+  if (component === "friction") {
+    return JSON.stringify({
+      problems: [],
+      most_cited: [],
+    });
+  }
+  if (component === "remedy") {
+    return JSON.stringify({
+      solutions: [],
+      uncovered_problems: [],
     });
   }
   return "{}";

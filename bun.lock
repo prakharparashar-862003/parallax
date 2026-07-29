@@ -97,6 +97,9 @@
       "dependencies": {
         "@parallax/shared": "workspace:*",
       },
+      "devDependencies": {
+        "@parallax/retrieve": "workspace:*",
+      },
     },
     "packages/reasoning/drift": {
       "name": "@parallax/drift",
@@ -118,6 +121,9 @@
       "dependencies": {
         "@parallax/shared": "workspace:*",
       },
+      "devDependencies": {
+        "@parallax/retrieve": "workspace:*",
+      },
     },
     "packages/reasoning/friction": {
       "name": "@parallax/friction",
@@ -125,12 +131,18 @@
       "dependencies": {
         "@parallax/shared": "workspace:*",
       },
+      "devDependencies": {
+        "@parallax/retrieve": "workspace:*",
+      },
     },
     "packages/reasoning/landscape": {
       "name": "@parallax/landscape",
       "version": "1.0.0",
       "dependencies": {
         "@parallax/shared": "workspace:*",
+      },
+      "devDependencies": {
+        "@parallax/retrieve": "workspace:*",
       },
     },
     "packages/reasoning/prospect": {
@@ -145,6 +157,9 @@
       "version": "1.0.0",
       "dependencies": {
         "@parallax/shared": "workspace:*",
+      },
+      "devDependencies": {
+        "@parallax/retrieve": "workspace:*",
       },
     },
     "packages/reasoning/scale": {
